@@ -1,0 +1,5 @@
+import requests
+from bs4 import BeautifulSoup
+import json
+
+# Script to fetch chart, extract date-value mappings, and submit to GitHub/report.json.
